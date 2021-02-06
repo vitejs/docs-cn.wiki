@@ -1,1 +1,1 @@
-Welcome to the docs-cn wiki!
+请阅读 Wiki 中的其他章节。
